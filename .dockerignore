@@ -1,5 +1,6 @@
+binarywizards-webapp/node_modules
 node_modules
 .git
-.dockerignore
-Dockerfile
 npm-debug.log
+.gitignore
+.gitlab-ci.yml
